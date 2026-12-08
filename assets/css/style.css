@@ -233,7 +233,7 @@ ul  { list-style: none; }
   position: relative; z-index: 1;
 }
 .numeros__grid {
-  display: grid; grid-template-columns: repeat(4, 1fr);
+  display: grid; grid-template-columns: repeat(3, 1fr);
   gap: 0; divide-x: 1px solid rgba(255,255,255,0.1);
 }
 .numero__item {
@@ -580,8 +580,6 @@ ul  { list-style: none; }
   .sobre__image-wrap { max-width: 380px; margin-inline: auto; }
   .sobre__image-tag { display: none; }
   .locais__grid { grid-template-columns: 1fr; }
-  .numeros__grid { grid-template-columns: repeat(2, 1fr); }
-  .numero__item:nth-child(2) { border-right: none; }
 }
 
 @media (max-width: 768px) {
@@ -607,7 +605,6 @@ ul  { list-style: none; }
 @media (max-width: 480px) {
   .hero__actions { flex-direction: column; align-items: stretch; }
   .btn { justify-content: center; }
-  .numeros__grid { grid-template-columns: repeat(2, 1fr); }
   .sobre__crms { justify-content: center; }
 }
 
